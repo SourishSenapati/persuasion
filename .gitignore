@@ -1,0 +1,20 @@
+# Heavy downloaded books, GPU OCR outputs, and local DB (rebuildable via scripts/)
+raw_books/
+ocr_text/checkpoints/
+ocr_text/markdown/
+ocr_text/audit_sheets/
+index/corpus.db
+index/*.tmp
+catalog/pg_catalog.csv
+catalog/download_ledger.json
+catalog/ocr_ledger.json
+
+# Python / IDE / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.tmp
+.DS_Store
+Thumbs.db

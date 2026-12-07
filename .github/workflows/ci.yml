@@ -1,0 +1,33 @@
+name: CI Validation
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Syntax check Python scripts and tests
+        run: python -m compileall -q scripts plugin_src tests
+
+      - name: Run unit test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify plugin manifest and LICENSE parity
+        run: |
+          python -c "import json, pathlib; p=pathlib.Path('plugin_src/plugin.json'); d=json.loads(p.read_text(encoding='utf-8')); assert d['name']=='persuasion-growth-forge'; root_lic=pathlib.Path('LICENSE').read_text(encoding='utf-8'); plug_lic=pathlib.Path('plugin_src/LICENSE').read_text(encoding='utf-8'); assert root_lic == plug_lic, 'plugin_src/LICENSE out of sync'"

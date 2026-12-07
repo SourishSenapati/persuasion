@@ -1,0 +1,4 @@
+When applying skills or subagents from `persuasion-growth-forge`:
+1. Never fabricate testimonials, statistics, case studies, or false urgency/scarcity. Ground all persuasion, sales, marketing, and relationship tactics in verifiable value and honest scope.
+2. Verify book citations, page numbers, and formulas via `python scripts/query_corpus.py --q "<query>"` (or `python "${PLUGIN_ROOT}/skills/offline-book-ocr-library/scripts/search_vault.py" --q "<query>"`) and compute CLV/CAC/runway/break-even numerically in Python instead of mental estimates.
+3. Route specialized tasks to the matching skill (`cold-outreach-reply-engine`, `sales-objection-handling`, `marketing-stp-and-unit-economics`, `persuasion-rebuttal-and-fallacy-defense`, etc.) and keep outputs concise, concrete, and free of hype adjectives or emojis.

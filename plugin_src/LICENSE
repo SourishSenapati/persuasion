@@ -1,0 +1,390 @@
+SOURISH SENAPATI PROPRIETARY TIERED COMMERCIAL AND REVOCABLE GRATUITOUS
+SOFTWARE, AGENT SKILL, AND DOCUMENTATION LICENSE AGREEMENT
+("AGREEMENT")
+
+Copyright (c) 2026 Sourish Senapati. All Rights Reserved.
+Canonical Repository: https://github.com/SourishSenapati/persuasion
+Licensor Commercial Contact: sourishsenapati791@gmail.com
+
+NOTICE TO ALL RECIPIENTS, REPOSITORY CLONERS, FORKERS, AND DEPLOYING ENTITIES:
+READ THIS AGREEMENT CAREFULLY BEFORE DOWNLOADING, CLONING, FORKING, INSTALLING,
+COPYING, COMPILING, INTEGRATING, EXECUTING, OR OTHERWISE UTILIZING ANY PART OF
+THE LICENSED MATERIALS. BY ACCESSING, INSTALLING, OR USING THE LICENSED
+MATERIALS IN ANY MANNER WHATSOEVER, YOU ("LICENSEE") UNCONDITIONALLY CONSENT TO
+BE BOUND BY ALL TERMS, CONDITIONS PRECEDENT, MONETARY OBLIGATIONS, AND
+REVOCATION RIGHTS SET FORTH HEREIN. IF YOU DO NOT AGREE TO THESE TERMS, OR IF
+YOU BELONG TO A COMMERCIAL TIER FOR WHICH APPLICABLE CONSIDERATION HAS NOT BEEN
+REMITTED IN ADVANCE, YOU HAVE NO LICENSE OR RIGHT TO USE THE LICENSED MATERIALS
+AND MUST IMMEDIATELY CEASE ALL USE AND DESTROY ALL COPIES IN YOUR POSSESSION.
+
+--------------------------------------------------------------------------------
+ARTICLE 1. DEFINITIONS
+--------------------------------------------------------------------------------
+
+1.1 "Licensor" means Sourish Senapati, an individual software author and
+engineer residing in Kolkata, West Bengal, India, together with his lawful
+successors and assigns.
+
+1.2 "Licensed Materials" means collectively all source code, Python scripts,
+SQLite FTS5 indexing utilities, OCR orchestration pipelines, Antigravity/agent
+plugin manifests (plugin.json), skill definitions (SKILL.md), subagent system
+prompts (agents/*.md), behavioral rules (rules/AGENTS.md), distilled reference
+manuals (references/*.md), playbooks, templates, visual assets, and accompanying
+documentation authored or compiled by Licensor within this repository and any
+associated distribution archive or plugin package.
+
+1.3 "Entity" or "Corporation" means any incorporated or unincorporated
+juridical person, business enterprise, public or private limited company,
+limited liability company (LLC), partnership, sole proprietorship operating as a
+commercial concern, venture-backed startup, consulting firm, financial
+institution, holding company, or revenue-generating division thereof.
+
+1.4 "Affiliate" means any entity that directly or indirectly controls, is
+controlled by, or is under common control with Licensee, where "control" denotes
+beneficial ownership of fifty percent (50%) or more of the voting equity or
+the contractual power to direct management and policies.
+
+1.5 "Consolidated Annual Gross Revenue" means the aggregate worldwide gross
+revenue, turnover, or gross receipts (prior to deduction of operating expenses,
+cost of goods sold, taxes, or intercompany eliminations except genuine arm's-
+length intracompany pass-throughs) earned by Licensee together with all of its
+Parent Entities, Subsidiaries, and Affiliates during either (a) Licensee's most
+recently completed fiscal year, or (b) Licensee's annualized trailing twelve-
+month accounting period immediately preceding first installation or deployment
+of the Licensed Materials, whichever amount is greater. All non-USD figures shall
+be converted to United States Dollars (USD) using the prevailing spot exchange
+rate on the date of determination.
+
+1.6 "Pause Event" means any unilateral notice, status update, commit, release
+note, banner modification to the Canonical Repository, or written notification
+issued by Licensor stating that the Tier A Gratuitous License has been paused,
+frozen, suspended, or terminated in whole or in part.
+
+1.7 "Use" or "Deployment" includes cloning, downloading, installing via CLI or
+plugin manager, incorporating into automated agent workflows, executing scripts,
+or reading/loading prompts, skills, or subagent configurations into any manual,
+local, cloud, or enterprise AI inference system.
+
+--------------------------------------------------------------------------------
+ARTICLE 2. TIERED LICENSE GRANT AND CONDITIONS PRECEDENT
+--------------------------------------------------------------------------------
+
+Subject strictly to Licensee's continuous compliance with all terms hereof and,
+where applicable, Licensor's actual receipt of cleared payment in full as a
+STRICT CONDITION PRECEDENT to any valid grant of rights, Licensor grants Licensee
+a non-exclusive, non-transferable, non-sublicensable license solely under the
+applicable Revenue Eligibility Tier below:
+
+2.1 TIER A — REVOCABLE GRATUITOUS LICENSE (USD $0.00 — SUBJECT TO PAUSE)
+(a) Eligibility: Tier A applies exclusively to:
+    (i) Natural persons acting strictly in an individual personal, educational,
+        or non-enterprise capacity;
+    (ii) Accredited degree-granting academic institutions and registered
+         non-profit charitable organizations; and
+    (iii) Small Entities whose Consolidated Annual Gross Revenue does NOT exceed
+          One Million United States Dollars (USD $1,000,000.00).
+(b) Grant & Revocability ("Free Until Paused"): Tier A is granted free of
+    monetary charge SOLELY UNTIL LICENSOR INITIATES A PAUSE EVENT. Licensee
+    expressly acknowledges and agrees that Tier A is a revocable, at-will
+    gratuitous privilege and confers no vested right to perpetual free access.
+(c) Effect of a Pause Event: Upon the occurrence of a Pause Event published by
+    Licensor, the Tier A grant shall automatically and prospectively suspend or
+    terminate in accordance with the Pause Event notice. Thereafter, no new
+    downloads, installations, deployments, upgrades, or continued commercial or
+    organizational executions under Tier A shall be permitted unless and until
+    Licensor publishes an express resumption notice or Licensee executes a paid
+    commercial license agreement with Licensor.
+
+2.2 TIER B — MID-MARKET COMMERCIAL CORPORATION LICENSE (USD $69.00 ONE-TIME)
+(a) Eligibility: Tier B is MANDATORY for any Entity or corporate group whose
+    Consolidated Annual Gross Revenue exceeds One Million United States Dollars
+    (USD $1,000,000.00) up to and including Two Hundred Fifty Million United
+    States Dollars (USD $250,000,000.00) ("Tier B Threshold").
+(b) Consideration & Grant: Upon full, cleared remittance to Licensor of a
+    one-time, non-refundable license fee of SIXTY-NINE UNITED STATES DOLLARS
+    (USD $69.00) and Licensor's issuance of written confirmation/receipt,
+    Licensor grants such Entity and its wholly owned internal business units a
+    perpetual, worldwide, non-exclusive, non-transferable internal organizational
+    license to install, execute, and adapt the Licensed Materials solely for
+    Licensee's internal business operations.
+(c) Insulation from Tier A Pause: A validly paid and unbreached Tier B License
+    shall remain in full force notwithstanding any subsequent Tier A Pause
+    Event.
+
+2.3 TIER C — LARGE ENTERPRISE CORPORATION LICENSE (USD $499.00 ONE-TIME)
+(a) Eligibility: Tier C is MANDATORY for any Entity, conglomerate, multinational
+    corporation, financial institution, or corporate group whose Consolidated
+    Annual Gross Revenue exceeds Two Hundred Fifty Million United States
+    Dollars (USD $250,000,000.00) ("Tier C Threshold").
+(b) Consideration & Grant: Upon full, cleared remittance to Licensor of a
+    one-time, non-refundable enterprise license fee of FOUR HUNDRED NINETY-NINE
+    UNITED STATES DOLLARS (USD $499.00) and Licensor's issuance of written
+    confirmation/receipt, Licensor grants such Enterprise and its Affiliates
+    a perpetual, worldwide, non-exclusive, non-transferable organization-wide
+    license to install, execute, and adapt the Licensed Materials solely for
+    internal enterprise and commercial operations.
+(c) Insulation from Tier A Pause: A validly paid and unbreached Tier C License
+    shall remain in full force notwithstanding any subsequent Tier A Pause
+    Event.
+
+2.4 CONDITION PRECEDENT; NO UNAUTHORIZED EVALUATION BEYOND INITIAL INSPECTION
+Payment of the applicable Tier B (USD $69.00) or Tier C (USD $499.00) fee is an
+express condition precedent to the grant of any license right to qualifying
+Entities. Passive read-only inspection of public repository source files for
+internal procurement evaluation lasting no more than forty-eight (48) hours
+without execution, ingestion, or deployment in any agentic, production, or
+revenue-supporting workflow is permitted solely to assess suitability; any
+deployment or continued retention beyond 48 hours without remittance constitutes
+unlicensed copyright infringement and breach of contract.
+
+2.5 UPWARD REVENUE TRUE-UP
+If a Tier A Entity subsequently crosses USD $1,000,000.00 in Consolidated Annual
+Gross Revenue while continuing to use the Licensed Materials, or a Tier B Entity
+subsequently crosses USD $250,000,000.00 prior to or at the time of deploying a
+new major version or expanding enterprise seat deployment, Licensee shall remit
+the applicable license fee (or incremental difference of USD $430.00 when
+upgrading from a verified paid Tier B license to Tier C) within thirty (30)
+calendar days of fiscal threshold determination.
+
+--------------------------------------------------------------------------------
+ARTICLE 3. RESTRICTIONS, ANTI-CIRCUMVENTION, AND PROHIBITED CONDUCT
+--------------------------------------------------------------------------------
+
+Licensee shall NOT, directly or indirectly, under any tier:
+(a) Sublicense, rent, lease, lend, sell, redistribute for fee, or offer the
+    Licensed Materials (in whole or in substantial part) as a commercial SaaS
+    prompt marketplace, competing agent skill store, hosted plugin service, or
+    standalone paid bundle without a separate written distribution agreement
+    executed by Licensor;
+(b) Create shell entities, compartmentalize subsidiaries, fragment reporting
+    entities, or misstate Consolidated Annual Gross Revenue in order to evade or
+    artificially depress applicability of the Tier B (USD $69.00) or Tier C
+    (USD $499.00) fee thresholds;
+(c) Remove, obscure, or alter any copyright notice, attribution header,
+    evidentiary tier warning, ethical constraint rule, or copy of this
+    Agreement embedded within any file, skill, or distribution;
+(d) Use the Licensed Materials to generate unsolicited bulk spam, fraudulent
+    impersonation, deceptive scarcity/false testimonials, or conduct violating
+    applicable anti-spam, privacy, consumer protection, or export laws;
+(e) Reverse engineer, decompile, disassemble, decrypt, decode, reconstruct, or
+    otherwise attempt to derive, discover, or extract underlying source code,
+    compiled artifacts, algorithmic scoring heuristics, OCR calibration weights,
+    SQLite FTS5 indexing logic, or hidden execution state from any packaged,
+    minified, compiled, or distributed binary or bundle form of the Licensed
+    Materials, except strictly to the minimum, non-waivable extent expressly
+    required by mandatory applicable statutory interoperability law — and then
+    solely after Licensee has delivered prior written notice to Licensor
+    identifying the exact interoperability interface requested and afforded
+    Licensor thirty (30) calendar days to supply such interface information;
+(f) Systematically scrape, crawl, extract, distill, or ingest the Licensed
+    Materials (including any skill architectures, decision trees, scoring
+    rubrics, subagent instructions, distilled reference manuals, or database
+    schemas) into any machine-learning training dataset, foundation-model
+    fine-tuning corpus, synthetic distillation pipeline, vector/embedding
+    clone, or automated prompt-extraction workflow for the purpose of training,
+    replicating, or powering any competing AI model, agent framework, or
+    commercial skill repository; or
+(g) Translate, paraphrase, obfuscate, re-wrap, or construct a functionally
+    equivalent "clean-room" clone or derivative wrapper of the Licensed
+    Materials so as to compete commercially with Licensor or circumvent the
+    Tier B (USD $69.00) or Tier C (USD $499.00) license obligations.
+
+--------------------------------------------------------------------------------
+ARTICLE 4. PAYMENT PROCEDURE AND COMPLIANCE VERIFICATION
+--------------------------------------------------------------------------------
+
+4.1 Commercial Licensing Procedure: Qualifying Tier B and Tier C Entities must
+contact Licensor at sourishsenapati791@gmail.com (Subject: "Commercial License
+Remittance - persuasion-growth-forge - [Entity Name]") prior to deployment to
+receive authorized payment instructions and an official signed License Receipt.
+
+4.2 Certification: Upon Licensor's reasonable written request (no more than once
+per twelve-month period where good-faith basis exists), an authorized officer
+of a corporate Licensee shall certify in writing its Consolidated Annual Gross
+Revenue tier and compliance with this Agreement within fifteen (15) business
+days.
+
+--------------------------------------------------------------------------------
+ARTICLE 5. THIRD-PARTY OPEN-ACCESS AND PUBLIC DOMAIN MATERIALS CARVE-OUT
+--------------------------------------------------------------------------------
+
+The Licensed Materials include automated discovery, downloading, OCR, and
+indexing scripts referencing external Public Domain works (including Project
+Gutenberg and pre-1928 Internet Archive holdings) and Creative Commons
+Attribution 4.0 (CC-BY 4.0) open textbooks (including OpenStax). Licensor makes
+no ownership claim over, and this Agreement imposes no fee or restriction upon,
+such underlying third-party Public Domain or CC-BY 4.0 works themselves, which
+remain governed strictly by their respective copyright status or open-access
+licenses. The fees and restrictions set forth in this Agreement apply solely to
+Licensor's original software, pipeline architecture, agent prompts, skills,
+synthesis guides, documentation, and curated plugin packaging. Each Licensee
+or user is solely responsible for independently verifying the copyright,
+public-domain, or open-license status of any external book or dataset in their
+local jurisdiction prior to downloading, hosting, indexing, or redistributing it.
+
+--------------------------------------------------------------------------------
+ARTICLE 6. INTELLECTUAL PROPERTY RESERVATION
+--------------------------------------------------------------------------------
+
+All right, title, and interest in and to the Licensed Materials, including all
+copyrights, trade secrets, prompt architectures, compilations, structures, and
+modifications made by Licensor, are and shall remain the sole and exclusive
+property of Sourish Senapati. No implied licenses are granted herein.
+
+--------------------------------------------------------------------------------
+ARTICLE 7. DISCLAIMER OF WARRANTIES
+--------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED MATERIALS ARE
+PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT
+WARRANTY OF ANY KIND. LICENSOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER
+EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+QUIET ENJOYMENT, ACCURACY OF OCR TRANSCRIPTIONS, STATISTICAL/FINANCIAL OUTPUTS,
+OR COMMERCIAL CONVERSION RESULTS, AND NON-INFRINGEMENT. LICENSEE ASSUMES FULL
+RESPONSIBILITY FOR INDEPENDENTLY VERIFYING ALL OUTBOUND COMMUNICATIONS,
+PRICING CALCULATIONS, AND LEGAL COMPLIANCE PRIOR TO USE.
+
+--------------------------------------------------------------------------------
+ARTICLE 8. LIMITATION OF LIABILITY AND INDEMNIFICATION
+--------------------------------------------------------------------------------
+
+8.1 LIMITATION OF LIABILITY: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW,
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS,
+REVENUE, GOODWILL, DATA, OR BUSINESS INTERRUPTION ARISING OUT OF OR RELATING TO
+THIS AGREEMENT OR THE LICENSED MATERIALS, HOWEVER CAUSED AND UNDER ANY THEORY
+OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. LICENSOR'S
+AGGREGATE CUMULATIVE LIABILITY UNDER THIS AGREEMENT SHALL IN NO EVENT EXCEED:
+(a) ZERO UNITED STATES DOLLARS (USD $0.00) FOR ANY TIER A LICENSEE; OR
+(b) THE EXACT ONE-TIME LICENSE FEE ACTUALLY RECEIVED BY LICENSOR FROM LICENSEE
+    UNDER TIER B (USD $69.00) OR TIER C (USD $499.00).
+
+8.2 INDEMNIFICATION: Licensee shall defend, indemnify, and hold harmless
+Licensor from and against any and all third-party claims, regulatory penalties,
+damages, liabilities, and reasonable legal fees arising out of (i) Licensee's
+breach of this Agreement, (ii) Licensee's commercial campaigns, sales outreach,
+or misrepresentations made using the Licensed Materials, or (iii) Licensee's
+violation of applicable privacy, spam, intellectual property, or commercial law.
+
+--------------------------------------------------------------------------------
+ARTICLE 9. TERM, TERMINATION, AND SURVIVAL
+--------------------------------------------------------------------------------
+
+This Agreement enters into force upon Licensee's first access, download, or Use
+of the Licensed Materials. All rights granted hereunder shall terminate
+automatically and without notice upon Licensee's material breach of any term
+(including non-payment of applicable Tier B or Tier C fees), or, with respect to
+Tier A, upon a Pause Event issued by Licensor (subject to the limited wind-down
+appeal procedure in Section 10.1(a)(iii)). Upon termination or Pause Event
+effectiveness, Licensee shall cease all covered Use and destroy or purge all
+unlicensed copies. Articles 1, 3, 5, 6, 7, 8, 9, 10, and 11 shall survive any
+expiration, pause, or termination of this Agreement.
+
+--------------------------------------------------------------------------------
+ARTICLE 10. FORMAL APPEALS, CURE SAFE HARBOR, IP TAKEDOWN, AND MANDATORY
+            PRE-LITIGATION DISPUTE RESOLUTION
+--------------------------------------------------------------------------------
+
+10.1 Licensee Administrative Appeals & Good-Faith Cure Process:
+(a) Appealable Determinations: Any Licensee or prospective user may submit a
+    formal written administrative appeal to Licensor seeking review of:
+    (i)   Revenue Tier Classification (including verification of non-profit
+          status, fiscal-year timing adjustments, or exclusion of verified
+          unconsolidated third-party pass-through receipts when determining
+          Consolidated Annual Gross Revenue);
+    (ii)  Good-Faith Inadvertent Use Cure (requesting a fourteen (14) calendar
+          day safe-harbor cure window to remit the applicable Tier B USD $69.00
+          or Tier C USD $499.00 fee following inadvertent deployment without
+          prior intent to evade);
+    (iii) Pause Event Transition Exemption (requesting up to fifteen (15)
+          calendar days of temporary read-only wind-down relief for active
+          non-commercial Tier A research workflows interrupted mid-execution by
+          a Pause Event); or
+    (iv)  Erroneous Revocation, Duplicate Charge, or Pre-Deployment Refund
+          Eligibility (submitted within seven (7) calendar days of payment
+          remittance where duplicate billing or verifiable technical failure
+          prevented initial access prior to deployment).
+(b) Filing Procedure & SLA: Appeals must be delivered via email to
+    sourishsenapati791@gmail.com with the subject line "LICENSE APPEAL - [Tier or
+    Notice Ref] - [Entity/Individual Name]" and must include: (1) appellant's
+    full legal identity and contact address; (2) exact basis for appeal; and
+    (3) supporting financial, technical, or receipt documentation. Licensor
+    shall acknowledge receipt and issue a reasoned written determination within
+    fifteen (15) business days. Pendency of a timely, good-faith appeal tolls
+    escalation of adverse administrative enforcement during the review window.
+
+10.2 Third-Party Intellectual Property & Copyright Safe-Harbor Appeal Channel:
+(a) Expedited Takedown Notice: Any author, publisher, copyright owner, or
+    authorized legal agent who contends in good faith that any catalog entry,
+    citation, distilled reference excerpt, or file within the Licensed Materials
+    infringes valid copyright or intellectual property rights may submit a
+    written Takedown Notice & Appeal prior to initiating any legal action, sent
+    to sourishsenapati791@gmail.com with subject line "IP / COPYRIGHT NOTICE &
+    APPEAL - persuasion-growth-forge", containing: (i) identification of the
+    protected work and proof of ownership/authorization; (ii) exact repository
+    file path, manifest identifier, or line range contested; (iii) jurisdiction
+    and statutory/registration basis for the claim; and (iv) a signed statement
+    of good-faith belief and accuracy.
+(b) Rapid Quarantine & Resolution SLA: Upon receipt of a compliant notice under
+    Section 10.2(a), Licensor shall review the submission and, where a prima
+    facie question of copyright status or attribution exists, temporarily
+    remove, disable, or quarantine the contested item within five (5) business
+    days while completing substantive verification or processing any lawful
+    counter-notification. Good-faith compliance with this Section 10.2 is an
+    express safe-harbor mechanism designed to resolve third-party IP concerns
+    amicably without litigation.
+
+10.3 Mandatory Pre-Litigation Exhaustion, Cooling-Off Period & Mediation:
+(a) Strict Condition Precedent to Suit: TO THE MAXIMUM EXTENT PERMITTED BY
+    APPLICABLE LAW, NEITHER LICENSOR NOR LICENSEE (NOR ANY THIRD-PARTY CLAIMANT
+    WHO SEEKS RECOURSE BASED UPON REPOSITORY ACCESS) MAY COMMENCE ANY COURT
+    ACTION, INJUNCTIVE FILING, OR JUDICIAL CLAIM ARISING OUT OF OR RELATING TO
+    THIS AGREEMENT OR THE LICENSED MATERIALS WITHOUT FIRST:
+    (i)   Exhausting the applicable Administrative Appeal (Section 10.1) or
+          IP Takedown Notice procedure (Section 10.2);
+    (ii)  Delivering a formal written Notice of Dispute specifying the factual
+          and legal basis of the claim and requested relief; and
+    (iii) Participating in good-faith written settlement discussions for thirty
+          (30) consecutive calendar days following receipt of the Notice of
+          Dispute ("Mandatory Cooling-Off Period").
+(b) Mediation for Commercial Controversies: If any dispute involving a Tier B
+    or Tier C commercial license, fee recovery, or breach claim remains
+    unresolved after the Mandatory Cooling-Off Period, the parties shall first
+    submit the dispute to confidential, non-binding online mediation (aligned
+    with the Mediation Act, 2023 (India) or mutually agreed institutional
+    mediation rules) for an additional thirty (30) calendar days before any
+    judicial suit may be filed.
+(c) Individual Capacity & Time Limitation: To the fullest extent permitted by
+    applicable law, all disputes shall be resolved strictly on an individual
+    basis and not as a plaintiff or class member in any purported class,
+    collective, or representative proceeding. Any claim or cause of action not
+    initiated within one (1) year after the complaining party first knew or
+    reasonably should have known of the underlying facts is permanently barred,
+    save where a longer statutory limitation period cannot legally be shortened.
+
+--------------------------------------------------------------------------------
+ARTICLE 11. GOVERNING LAW, JURISDICTION, AND GENERAL PROVISIONS
+--------------------------------------------------------------------------------
+
+11.1 Governing Law & Venue: Subject to Section 10.3, this Agreement shall be
+governed by and construed in accordance with the substantive laws of the Republic
+of India, without regard to conflict-of-laws principles. Subject to mandatory
+applicable local consumer protections where required by statute, the competent
+courts situated in Kolkata, West Bengal, India shall have exclusive jurisdiction
+over any unresolved dispute arising hereunder, and Licensee irrevocably submits
+to such jurisdiction.
+
+11.2 Severability & Statutory Savings: If any provision of this Agreement (including
+any pricing tier, pause right, or appeal/limitation clause) is held invalid or
+unenforceable under mandatory law of a particular jurisdiction, such provision
+shall be reformed to the minimum extent necessary to render it lawful and
+enforceable, and the remaining provisions shall remain in full force and effect.
+Failure by Licensor to enforce any right on one occasion shall not constitute a
+waiver of future enforcement.
+
+11.3 Entire Agreement: This Agreement constitutes the complete, final, and
+exclusive statement of the licensing terms governing the Licensed Materials and
+supersedes all prior informal communications or open-source template headers.
+Only a written amendment expressly executed by Sourish Senapati may modify the
+terms governing any paid commercial grant.

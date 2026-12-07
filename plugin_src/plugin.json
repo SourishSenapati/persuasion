@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "persuasion-growth-forge",
+  "displayName": "Persuasion, Sales & Growth Forge",
+  "version": "1.1.0",
+  "description": "10 specialized book-grounded skills and 5 subagents for cold outreach, sales discovery, objection handling, scientific copywriting, STP/CAC-LTV math, rhetoric, fallacy defense, startup execution, romance resonance, and offline RTX GPU book OCR.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my landing page copy and run Python CLV/CAC unit economics using Hopkins Scientific Advertising and OpenStax Marketing.",
+    "Draft a cold outreach email to a research supervisor or hiring manager and handle price/vendor objections.",
+    "Run offline RTX GPU OCR on local books and query the indexed 106-book corpus with page-level citations."
+  ],
+  "author": {
+    "name": "Sourish Senapati",
+    "url": "https://github.com/SourishSenapati"
+  },
+  "homepage": "https://github.com/SourishSenapati/persuasion",
+  "repository": "https://github.com/SourishSenapati/persuasion",
+  "license": "Proprietary",
+  "keywords": [
+    "sales",
+    "marketing",
+    "persuasion",
+    "cold-outreach",
+    "startup",
+    "copywriting",
+    "rhetoric",
+    "romance",
+    "gpu-ocr",
+    "sqlite-fts5"
+  ]
+}
