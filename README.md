@@ -1,4 +1,4 @@
-# Persuasion, Sales & Growth Forge (`persuasion-growth-forge`)
+# Persuasion, Sales & Growth Forge (`persuasion`)
 
 An open-source Antigravity plugin, skill suite, subagent roster, and offline RTX GPU OCR book intelligence pipeline across **Sales**, **Marketing**, **Persuasion & Rhetoric**, **Startups**, **Cold Outreach**, and **Romance / Emotional Resonance**.
 
